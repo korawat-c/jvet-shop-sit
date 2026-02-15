@@ -8,18 +8,25 @@
   <meta name="keywords" content="คลินิกสัตว์พิษณุโลก, โรงพยาบาลสัตว์พิษณุโลก, หมอสัตว์พิษณุโลก, โรงแรมสุนัขพิษณุโลก, โรงแรมแมวพิษณุโลก, ทำหมันสุนัข, ทำหมันแมว, ฉีดวัคซีนสุนัข, ฉีดวัคซีนแมว, อาบน้ำตัดขนสุนัข, J Vet Clinic, jvet.shop, คลินิกสัตว์ใกล้ฉัน" />
   
   <link rel="canonical" href="https://www.jvet.shop/" />
+  <link rel="icon" href="/assets/logo_jvet.jpg" type="image/jpeg" />
   <meta property="og:title" content="คลินิกและโรงแรมสัตว์ เจ เว็ท พิษณุโลก" />
   <meta property="og:description" content="บริการรักษาสัตว์ครบวงจร ผ่าตัด ทำหมัน เอ็กซเรย์ โรงแรมสุนัข-แมว" />
   <meta property="og:url" content="https://www.jvet.shop/" />
   <meta property="og:type" content="website" />
-  
+  <meta property="og:image" content="https://www.jvet.shop/assets/Promo_img1_cropped.jpg" />
+  <meta property="og:locale" content="th_TH" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="คลินิกและโรงแรมสัตว์ เจ เว็ท พิษณุโลก" />
+  <meta name="twitter:description" content="บริการรักษาสัตว์ครบวงจร ผ่าตัด ทำหมัน เอ็กซเรย์ โรงแรมสุนัข-แมว" />
+  <meta name="twitter:image" content="https://www.jvet.shop/assets/Promo_img1_cropped.jpg" />
+
   <style>
     :root{
       --brand:#1877f2;
       --brand-light:#e7f3ff;
       --text:#050505;
       --text-secondary:#65676b;
-      --muted:#8a8d91;
+      --muted:#717579;
       --border:#dddfe2;
       --bg:#f0f2f5;
       --card-shadow:0 1px 2px rgba(0,0,0,0.1);
@@ -28,11 +35,11 @@
     *{box-sizing:border-box}
     body{
       margin:0;
-      font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Roboto','Oxygen','Ubuntu','Cantarell','Fira Sans','Droid Sans','Helvetica Neue','Kanit',sans-serif;
+      font-family:'Kanit',-apple-system,BlinkMacSystemFont,'Segoe UI','Roboto','Oxygen','Ubuntu','Cantarell','Fira Sans','Droid Sans','Helvetica Neue',sans-serif;
       color:var(--text);
       line-height:1.6;
       background:var(--bg);
-      font-size:15px;
+      font-size:16px;
       -webkit-font-smoothing:antialiased;
     }
     h1{font-size:28px;font-weight:700;line-height:1.2;margin:16px 0}
@@ -81,7 +88,9 @@
     .btn.primary:hover{
       background:#166fe5;
     }
-    
+    .btn:active{transform:scale(0.95);transition:transform 0.1s}
+    .btn.primary:active{background:#1466cc}
+
     .cta{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}
     .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
     .muted{color:var(--muted);font-size:13px}
@@ -176,7 +185,7 @@
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700&display=swap" rel="stylesheet">
   
   <script type="application/ld+json">
   {
@@ -203,10 +212,10 @@
   <header>
     <div class="card" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:12px 20px">
       <div style="display:flex;align-items:center;gap:12px">
-        <img src="/assets/logo_jvet.jpg" alt="คลินิกสัตว์ J Vet พิษณุโลก - โลโก้" 
+        <img src="/assets/logo_jvet.jpg" alt="คลินิกสัตว์ J Vet พิษณุโลก - โลโก้" width="50" height="50"
              style="height:50px;width:50px;object-fit:cover;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,0.1)"/>
         <div>
-          <h1 style="margin:0;font-size:20px;font-weight:700;color:var(--brand)">J VET CLINIC</h1>
+          <span style="margin:0;font-size:20px;font-weight:700;color:var(--brand);display:block">J VET CLINIC</span>
           <p style="margin:0;font-size:13px;color:var(--text-secondary)">คลินิกและโรงแรมสัตว์ พิษณุโลก</p>
         </div>
       </div>
@@ -219,6 +228,7 @@
     </div>
   </header>
 
+  <main>
   <section>
     <div class="hero">
       <div>
@@ -226,8 +236,8 @@
         <p class="muted">J Veterinary Clinic - บริการรักษาสัตว์ครบวงจร</p>
         <div class="cta">
           <a class="btn primary" href="tel:+66943244945">📞 094-324-4945</a>
-          <a class="btn" href="https://maps.app.goo.gl/rtCBjvfMJG7v8hx8A" target="_blank">🗺️ แผนที่</a>
-          <a class="btn" href="https://www.facebook.com/JVetClinicAndHotel" target="_blank">💬 Facebook</a>
+          <a class="btn" href="https://maps.app.goo.gl/rtCBjvfMJG7v8hx8A" target="_blank" rel="noopener noreferrer">🗺️ แผนที่</a>
+          <a class="btn" href="https://www.facebook.com/JVetClinicAndHotel" target="_blank" rel="noopener noreferrer">💬 Facebook</a>
         </div>
         <p><strong>📍 ที่อยู่:</strong> 81/13 Singhawat Rd, เมือง Phitsanulok 65000</p>
         <p><strong>⏰ เปิด:</strong> ทุกวัน 9:00-20:00</p>
@@ -237,7 +247,7 @@
         </div>
       </div>
       <div class="card" style="padding:0;overflow:hidden;background:#000">
-        <img src="/assets/Promo_img1_cropped.jpg" alt="โรงแรมแมว โรงแรมสุนัข พิษณุโลก - บริการรับฝากสัตว์เลี้ยง J Vet Clinic" 
+        <img src="/assets/Promo_img1_cropped.jpg" alt="โรงแรมแมว โรงแรมสุนัข พิษณุโลก - บริการรับฝากสัตว์เลี้ยง J Vet Clinic" width="480" height="450"
              style="width:100%;height:450px;object-fit:contain;border-radius:8px;background:#000"/>
       </div>
     </div>
@@ -299,7 +309,7 @@
           <li>💰 ราคาโปร่งใส ปรึกษาฟรี</li>
           <li>🚗 มีที่จอดรถสะดวก</li>
           <li>🌙 รับฝากสัตว์ป่วยค้างคืน</li>
-          <li>⭐ <a href="https://www.facebook.com/JVetClinicAndHotel/reviews" target="_blank" style="color:inherit;text-decoration:underline">100% แนะนำ (32 รีวิว)</a></li>
+          <li>⭐ <a href="https://www.facebook.com/JVetClinicAndHotel/reviews" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline">100% แนะนำ (32 รีวิว)</a></li>
         </ul>
       </div>
       <div class="card">
@@ -331,9 +341,9 @@
         <h2>📞 ติดต่อเรา</h2>
         <div style="line-height:2;font-size:15px">
           <p><strong>📱 โทร:</strong> <a href="tel:+66943244945" style="font-weight:500">094-324-4945</a></p>
-          <p><strong>📍 ที่อยู่:</strong> <a href="https://maps.app.goo.gl/rtCBjvfMJG7v8hx8A" target="_blank" style="font-weight:500">81/13 Singhawat Rd, เมือง Phitsanulok 65000</a></p>
-          <p><strong>💬 Facebook:</strong> <a href="https://www.facebook.com/JVetClinicAndHotel" target="_blank" style="font-weight:500">JVetClinicAndHotel</a></p>
-          <p><strong>📱 LINE:</strong> <a href="https://line.me/ti/p/~0943244945" target="_blank" style="font-weight:500">094-324-4945</a></p>
+          <p><strong>📍 ที่อยู่:</strong> <a href="https://maps.app.goo.gl/rtCBjvfMJG7v8hx8A" target="_blank" rel="noopener noreferrer" style="font-weight:500">81/13 Singhawat Rd, เมือง Phitsanulok 65000</a></p>
+          <p><strong>💬 Facebook:</strong> <a href="https://www.facebook.com/JVetClinicAndHotel" target="_blank" rel="noopener noreferrer" style="font-weight:500">JVetClinicAndHotel</a></p>
+          <p><strong>📱 LINE:</strong> <a href="https://line.me/ti/p/~0943244945" target="_blank" rel="noopener noreferrer" style="font-weight:500">094-324-4945</a></p>
         </div>
         <div style="margin-top:20px;padding:16px;background:var(--brand-light);border-radius:8px">
           <strong style="color:var(--brand)">💬 สอบถามข้อมูลเพิ่มเติม</strong>
@@ -345,11 +355,11 @@
         <p>สอบถามข้อมูล นัดหมาย หรือปรึกษาปัญหาสุขภาพสัตว์เลี้ยง</p>
         
         <div style="display:grid;gap:12px;margin-top:20px">
-          <a href="https://m.me/JVetClinicAndHotel" target="_blank" class="btn primary" style="width:100%;justify-content:center;padding:14px;font-size:16px">
+          <a href="https://m.me/JVetClinicAndHotel" target="_blank" rel="noopener noreferrer" class="btn primary" style="width:100%;justify-content:center;padding:14px;font-size:16px">
             💬 ส่งข้อความทาง Facebook Messenger
           </a>
           
-          <a href="https://line.me/ti/p/~0943244945" target="_blank" class="btn" style="width:100%;justify-content:center;padding:14px;background:#00B900;color:white;font-size:16px">
+          <a href="https://line.me/ti/p/~0943244945" target="_blank" rel="noopener noreferrer" class="btn" style="width:100%;justify-content:center;padding:14px;background:#00B900;color:white;font-size:16px">
             <span style="font-size:20px">📱</span> ส่งข้อความทาง LINE
           </a>
           
@@ -366,6 +376,7 @@
       </div>
     </div>
   </section>
+  </main>
 
   <footer>
     <div class="card" style="text-align:center">
