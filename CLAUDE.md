@@ -37,7 +37,7 @@ Since this is a static site with no build process:
 
 ### Website Style
 - Uses CSS custom properties for consistent theming
-- Brand color: `--brand: #1877f2` (Facebook blue)
+- Brand colors (from logo): white background, green `--green: #086f3a` text, red `--red: #eb1919` accents
 - Thai language primary with English where appropriate
 - Modern card-based design with subtle shadows
 
